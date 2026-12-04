@@ -1,6 +1,5 @@
 @import "./colors.css";
 
-/* Reset */
 * {
     margin: 0;
     padding: 0;
@@ -89,7 +88,7 @@
     color: var(--Baklava);
     transition: all 0.3s ease;
 }
-/* Responsive */
+
 @media (max-width: 768px) {
     nav {
         flex-direction: column;

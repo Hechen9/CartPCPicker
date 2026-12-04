@@ -1,2 +1,2 @@
 # CartPCPicker
-My attempt at a custom version of PCPartPicker
+My attempt at a version of PCPartPicker
