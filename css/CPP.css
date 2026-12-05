@@ -6,7 +6,6 @@
     box-sizing: border-box;
 }
 
-/* Navigation */
 .navbar {
     background: var(--Deep_Blue);
     display: flex;
@@ -89,6 +88,12 @@
     transition: all 0.3s ease;
 }
 
+.images{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+}
 @media (max-width: 768px) {
     nav {
         flex-direction: column;
